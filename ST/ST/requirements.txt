@@ -1,0 +1,9 @@
+# Smart Parking Allocation System Requirements
+# Core Python libraries (built-in, no external dependencies needed)
+# threading - for multithreading simulation
+# queue - for FCFS and priority queues
+# time - for timing and delays
+# tkinter - for GUI (comes with Python)
+# sqlite3 - for data persistence (built-in)
+# random - for simulation randomness
+# datetime - for timestamps
